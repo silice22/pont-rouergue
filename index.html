@@ -5,7 +5,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Pont du Rouergue — La Réole : ouvert ou fermé ?</title>
-<meta name="description" content="État en temps réel du pont du Rouergue à La Réole (piétons/vélos) et prévisions de fermeture selon la température." />
+<meta name="description" content="État en temps réel du pont du Rouergue à La Réole (piétons/vélos), navette de substitution, chantier de réhabilitation et déviations." />
 <meta name="theme-color" content="#0f172a" />
 <link rel="manifest" href="manifest.json" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -67,8 +67,13 @@
   #installBanner button { background: var(--accent); color: #082032; border: 0; border-radius: 8px; padding: 8px 14px; font-weight: 600; cursor: pointer; margin-right: 8px; }
   #installBanner button.close { background: transparent; color: var(--muted); font-weight: 400; }
   .btnRow { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
-  .btnRow button { background: rgba(56,189,248,.15); color: var(--accent); border: 1px solid rgba(56,189,248,.4); border-radius: 10px; padding: 8px 14px; font-size: .85rem; cursor: pointer; }
+  .btnRow button { background: rgba(56,189,248,.15); color: var(--accent); border: 1px solid rgba(56,189,248,.4); border-radius: 10px; padding: 8px 14px; font-size: 0.85rem; cursor: pointer; }
   .btnRow button:hover { background: rgba(56,189,248,.3); }
+  .subh { color: var(--accent); font-size: 0.8rem; text-transform: uppercase; letter-spacing: .04em; margin: 14px 0 6px; font-weight: 600; }
+  .hrow { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+  .hrow span { background: rgba(56,189,248,.12); border: 1px solid rgba(56,189,248,.35); color: var(--text); border-radius: 8px; padding: 4px 10px; font-size: 0.85rem; white-space: nowrap; }
+  .note { padding: 10px 12px; border-left: 3px solid var(--amber); background: rgba(245,158,11,.08); border-radius: 8px; font-size: 0.85rem; margin-top: 10px; line-height: 1.5; }
+  .card a { color: var(--accent); }
 </style>
 </head>
 <body>
@@ -110,6 +115,50 @@
   </div>
 
   <div class="card">
+    <h3>🚌 Navette gratuite Rouergue ⇄ centre</h3>
+    <p class="muted">
+      Le Département maintient une <b>navette gratuite, du lundi au vendredi</b> (dispositif hiver 2026-2027, depuis le 2 novembre 2026),
+      même quand le pont est ouvert. Elle dessert la gare de La Réole et, selon l'horaire, l'ascenseur ou l'école.
+    </p>
+    <p class="subh">Départs de l'arrêt Rouergue</p>
+    <div class="hrow">
+      <span>6 h 55</span><span>7 h 20</span><span>7 h 45</span><span>8 h 15</span>
+      <span>16 h 15</span><span>17 h 00</span>
+    </div>
+    <p class="muted">Arrêt Jacobins desservi à 7 h 52 (vers l'école).</p>
+    <p class="subh">Retours vers le Rouergue</p>
+    <p class="muted">De 7 h 15 à 8 h 55 le matin, puis de 16 h 10 à 17 h 30 l'après-midi (Jacobins au passage de 17 h 17).</p>
+    <p class="muted" style="margin-top:10px">
+      <b>En complément</b> : transport à la demande gratuit (Sud Gironde Mobilités), du lundi au vendredi de 8 h à 18 h,
+      1 aller-retour par jour maximum, à réserver au plus tard l'avant-veille à 17 h (via l'application ou le site CitiMoov). Plus de 200 points d'arrêt sur le territoire.
+      Rotations du mercredi midi et du samedi supprimées cet hiver.
+    </p>
+    <div class="note">
+      ⚠️ À partir du <b>4 janvier 2027</b>, le Département fait évoluer les horaires de la navette à la suite des demandes des habitants.
+      Vérifiez les horaires à jour sur <a href="https://www.gironde.fr/les-mobilites/inforoutes-les-travaux-sur-nos-routes" rel="noopener" target="_blank">Inforoutes (gironde.fr)</a>.
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>🚧 Chantier &amp; avenir du pont</h3>
+    <p class="muted">
+      Fermé à la circulation automobile depuis le <b>13 août 2021</b> en raison de la dégradation de la structure.
+      Après concertation, le Département a retenu la <b>réhabilitation complète</b> de l'ouvrage :
+      une voie de circulation en sens unique pour les véhicules de moins de 3,5 t,
+      et une voie bidirectionnelle réservée aux piétons et cyclistes.
+      Démarrage prévisionnel des travaux : <b>2027</b>, pour une durée d'environ deux ans.
+    </p>
+    <p class="subh">Déviations en vigueur</p>
+    <p class="muted">
+      Par le nouveau pont de La Réole, via les RD 9E6, RD 9 et RD 9E1.
+    </p>
+    <p class="muted" style="margin-top:10px">
+      Questions ou signalements : <a href="mailto:pont-rouergue@gironde.fr">pont-rouergue@gironde.fr</a> ·
+      Alertes SMS sur les fermetures : <a href="https://www.gironde.fr/les-mobilites/inforoutes-les-travaux-sur-nos-routes" rel="noopener" target="_blank">page Inforoutes</a>.
+    </p>
+  </div>
+
+  <div class="card">
     <h3>ℹ️ Comment ça marche</h3>
     <p class="muted">
       Le pont suspendu du Rouergue (1934) est fermé aux véhicules depuis août 2021.
@@ -124,7 +173,8 @@
 
   <footer>
     Données météo : <a href="https://open-meteo.com" rel="noopener" target="_blank">Open-Meteo</a> (gratuit, sans clé).<br/>
-    Règle de fermeture : <a href="https://www.gironde.fr/espace-presse/pont-du-rouergue-la-reole-service-de-navette-et-transport-gratuit-la-demande" rel="noopener" target="_blank">Département de la Gironde</a> ·
+    Règle de fermeture et navette : <a href="https://www.gironde.fr/espace-presse/pont-du-rouergue-la-reole-service-de-navette-et-transport-gratuit-la-demande" rel="noopener" target="_blank">Département de la Gironde</a> ·
+    <a href="https://www.gironde.fr/les-mobilites/inforoutes-les-travaux-sur-nos-routes" rel="noopener" target="_blank">Inforoutes</a> ·
     <a href="https://www.lareole.fr/fermeture-du-pont-du-rouergue-2/" rel="noopener" target="_blank">Mairie de La Réole</a><br/>
     Site non officiel, fourni sans garantie. Mis à jour à chaque chargement de page.
   </footer>
